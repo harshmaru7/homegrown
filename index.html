@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Homegrown India - Discover Indian Brands</title>
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- Header -->
+        <header>
+            <div class="container">
+                <nav>
+                    <a href="#" class="logo">
+                        <div class="logo-icon"></div>
+                        <span>Homegrown</span>
+                    </a>
+                    <ul class="nav-links">
+                        <li><a href="#brands">Browse Brands</a></li>
+                        <li><a href="#submit">Submit Brand</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Discover <span>Indian Homegrown</span> Brands</h1>
+                <p>
+                    Find and support authentic Indian brands. Search our curated
+                    database of homegrown companies making a difference.
+                </p>
+
+                <!-- Search Box -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search for a brand..."
+                            autocomplete="off"
+                        />
+                        <button class="search-btn">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="20"
+                                height="20"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalBrands">0</div>
+                        <div class="stat-label">Brands Listed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="verifiedBrands">0</div>
+                        <div class="stat-label">Verified</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalCategories">0</div>
+                        <div class="stat-label">Categories</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main id="brands">
+            <div class="container">
+                <!-- Section Header with Filters -->
+                <div class="section-header">
+                    <div>
+                        <h2>All Brands</h2>
+                        <p id="resultsCount">Showing all brands</p>
+                    </div>
+                    <div class="filter-tabs">
+                        <select id="categoryFilter" class="filter-tab">
+                            <option value="">All Categories</option>
+                        </select>
+                        <select id="homegrownFilter" class="filter-tab">
+                            <option value="">All Brands</option>
+                            <option value="true">Homegrown Only</option>
+                            <option value="false">Others</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Brands Grid -->
+                <div class="brand-grid" id="brandsGrid">
+                    <!-- Brands will be dynamically inserted here -->
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Submit Section -->
+        <section class="submit-section" id="submit">
+            <div class="container">
+                <div class="submit-content">
+                    <div class="submit-info">
+                        <h2>List Your Brand</h2>
+                        <p>
+                            Are you a brand owner? Get your homegrown Indian
+                            brand featured in our directory and reach thousands
+                            of conscious consumers.
+                        </p>
+                        <ul class="submit-benefits">
+                            <li>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <polyline
+                                        points="20 6 9 17 4 12"
+                                    ></polyline>
+                                </svg>
+                                Free listing for verified Indian brands
+                            </li>
+                            <li>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <polyline
+                                        points="20 6 9 17 4 12"
+                                    ></polyline>
+                                </svg>
+                                Increase your brand visibility
+                            </li>
+                            <li>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <polyline
+                                        points="20 6 9 17 4 12"
+                                    ></polyline>
+                                </svg>
+                                Connect with conscious consumers
+                            </li>
+                            <li>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <polyline
+                                        points="20 6 9 17 4 12"
+                                    ></polyline>
+                                </svg>
+                                Get verified badge after review
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="submit-form" id="submitFormContainer">
+                        <form id="brandForm">
+                            <div class="form-group">
+                                <label for="brandName">Brand Name *</label>
+                                <input
+                                    type="text"
+                                    id="brandName"
+                                    name="brandName"
+                                    required
+                                    placeholder="Enter your brand name"
+                                />
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="brandCategory"
+                                        >Category *</label
+                                    >
+                                    <select
+                                        id="brandCategory"
+                                        name="brandCategory"
+                                        required
+                                    >
+                                        <option value="">
+                                            Select category
+                                        </option>
+                                        <option value="Electronics">
+                                            Electronics
+                                        </option>
+                                        <option value="Fashion & Lifestyle">
+                                            Fashion & Lifestyle
+                                        </option>
+                                        <option value="Beauty & Personal Care">
+                                            Beauty & Personal Care
+                                        </option>
+                                        <option value="Food & Beverages">
+                                            Food & Beverages
+                                        </option>
+                                        <option value="FMCG">FMCG</option>
+                                        <option value="Technology">
+                                            Technology
+                                        </option>
+                                        <option value="Automotive">
+                                            Automotive
+                                        </option>
+                                        <option value="Healthcare">
+                                            Healthcare
+                                        </option>
+                                        <option value="Home & Living">
+                                            Home & Living
+                                        </option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="foundedYear"
+                                        >Founded Year *</label
+                                    >
+                                    <input
+                                        type="number"
+                                        id="foundedYear"
+                                        name="foundedYear"
+                                        required
+                                        min="1800"
+                                        max="2024"
+                                        placeholder="e.g., 2015"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="brandWebsite">Website URL *</label>
+                                <input
+                                    type="url"
+                                    id="brandWebsite"
+                                    name="brandWebsite"
+                                    required
+                                    placeholder="https://www.yourbrand.com"
+                                />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="parentCompany"
+                                    >Parent Company</label
+                                >
+                                <input
+                                    type="text"
+                                    id="parentCompany"
+                                    name="parentCompany"
+                                    placeholder="Parent company name (if any)"
+                                />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="brandDescription"
+                                    >Brand Description *</label
+                                >
+                                <textarea
+                                    id="brandDescription"
+                                    name="brandDescription"
+                                    required
+                                    placeholder="Tell us about your brand..."
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Brand Status</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input
+                                            type="checkbox"
+                                            name="homegrown"
+                                            id="isHomegrown"
+                                            checked
+                                        />
+                                        <span>Homegrown Indian Brand</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input
+                                            type="checkbox"
+                                            name="madeInIndia"
+                                            id="isMadeInIndia"
+                                            checked
+                                        />
+                                        <span>Made in India</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail"
+                                    >Contact Email *</label
+                                >
+                                <input
+                                    type="email"
+                                    id="contactEmail"
+                                    name="contactEmail"
+                                    required
+                                    placeholder="your@email.com"
+                                />
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                Submit Brand for Review
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div class="success-message" id="formMessage">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="64"
+                                height="64"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path
+                                    d="M22 11.08V12a10 10 0 1 1-5.93-9.14"
+                                ></path>
+                                <polyline
+                                    points="22 4 12 14.01 9 11.01"
+                                ></polyline>
+                            </svg>
+                            <h3>Thank You!</h3>
+                            <p>
+                                Your brand has been submitted for review. We
+                                will get back to you within 3-5 business days.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="about">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <a href="#" class="logo">
+                            <div class="logo-icon"></div>
+                            <span>Homegrown</span>
+                        </a>
+                        <p>
+                            Helping consumers discover and support authentic
+                            Indian homegrown brands since 2024.
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#brands">Browse Brands</a></li>
+                            <li><a href="#submit">Submit Brand</a></li>
+                            <li><a href="#about">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="#">Electronics</a></li>
+                            <li><a href="#">Fashion</a></li>
+                            <li><a href="#">Food & Beverages</a></li>
+                            <li><a href="#">Beauty & Care</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                        Made with pride in India. Supporting the Vocal for Local
+                        movement.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
